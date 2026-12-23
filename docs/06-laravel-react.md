@@ -54,9 +54,9 @@ O Laravel é a API. O React busca os dados e monta o visual.
 
 ```json
 [
-  { "id": 1, "nome": "Akame" },
-  { "id": 2, "nome": "Mine" },
-  { "id": 3, "nome": "Tatsumi" }
+  { "id": 1, "nome": "Akame", "imagem": "/img/personagens/akame.jpg" },
+  { "id": 2, "nome": "Mine", "imagem": "/img/personagens/mine.jpg" },
+  { "id": 3, "nome": "Tatsumi", "imagem": "/img/personagens/tatsumi.jpg" }
 ]
 ```
 

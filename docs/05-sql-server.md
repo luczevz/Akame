@@ -34,6 +34,7 @@ A tabela de estudo da página é `personagens`:
 | --- | --- |
 | `id` | Identificador |
 | `nome` | Nome do personagem |
+| `imagem` | Caminho da foto, por exemplo `/img/personagens/akame.jpg` |
 | `created_at` | Data de criação |
 | `updated_at` | Data de atualização |
 
@@ -56,7 +57,7 @@ ORDER BY TABLE_NAME;
 SELECT * FROM migrations;
 SELECT * FROM users;
 SELECT * FROM sessions;
-SELECT id, nome FROM personagens ORDER BY id;
+SELECT id, nome, imagem FROM personagens ORDER BY id;
 ```
 
 ## Conferência antes de mudar dados

@@ -20,6 +20,7 @@ Esta pasta registra o ambiente, o código atual e o fluxo de estudo.
 8. [Comandos](08-comandos.md)
 9. [Problemas comuns](09-problemas-comuns.md)
 10. [Estudos iniciais: entendendo cada rota](10-rotas.md)
+11. [Site web e aplicativo de celular](11-web-e-app.md)
 
 ## Estado atual
 
@@ -30,6 +31,7 @@ Esta pasta registra o ambiente, o código atual e o fluxo de estudo.
 | Laravel | 13.49.0 |
 | PHP | 8.4.29, em `C:\xampp\php\php.exe` |
 | Front-end atual | React + Vite |
+| Aplicativo | Expo em `mobile/` |
 | API | [http://localhost/api/personagens](http://localhost/api/personagens) |
 | Banco | SQL Server `localhost\MSSQLSERVER01`, database `Akame` |
 | SSMS | Conectar em `DESKTOP-62IJKLC\MSSQLSERVER01` |

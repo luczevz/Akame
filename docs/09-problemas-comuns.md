@@ -59,6 +59,13 @@ Use `C:\LUCAS AZEVEDO DE SOUZA\Akame`.
 ## A lista de personagens não aparece
 
 1. Abra [http://localhost/api/personagens](http://localhost/api/personagens).
-2. Confira se o JSON traz Akame, Mine e Tatsumi.
-3. No SSMS, rode `SELECT id, nome FROM personagens ORDER BY id;`.
+2. Confira se o JSON traz nome e imagem de cada personagem.
+3. No SSMS, rode `SELECT id, nome, imagem FROM personagens ORDER BY id;`.
 4. Se a tabela estiver vazia, rode `C:\xampp\php\php.exe artisan db:seed --class=PersonagemSeeder`.
+
+## O aplicativo não carrega os personagens
+
+1. Confirme se a API abre em [http://localhost/api/personagens](http://localhost/api/personagens).
+2. No celular, confirme se `mobile\config.js` usa o IP atual do computador.
+3. Celular e computador precisam estar na mesma rede.
+4. Leia [11-web-e-app.md](11-web-e-app.md).

@@ -55,10 +55,17 @@ export default function AkameApp() {
                 <div className="anime">
                     {erro && <p className="text">{erro}</p>}
 
-                    {personagens.map((personagem) => (
-                        <ul key={personagem.id}>
-                            <li>{personagem.nome}</li>
-                        </ul>
+                    {personagens.map((personagem, indice) => (
+                        <article
+                            key={personagem.id}
+                            className="personagem-card"
+                            style={{ animationDelay: `${indice * 0.08}s` }}
+                        >
+                            <div className="personagem-foto">
+                                <img src={personagem.imagem} alt={personagem.nome} />
+                            </div>
+                            <h3>{personagem.nome}</h3>
+                        </article>
                     ))}
                 </div>
             </section>

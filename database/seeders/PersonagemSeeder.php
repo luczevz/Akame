@@ -12,8 +12,21 @@ class PersonagemSeeder extends Seeder
      */
     public function run(): void
     {
-        foreach (['Akame', 'Mine', 'Tatsumi'] as $nome) {
-            Personagem::query()->firstOrCreate(['nome' => $nome]);
+        $personagens = [
+            ['nome' => 'Akame', 'imagem' => '/img/personagens/akame.jpg'],
+            ['nome' => 'Mine', 'imagem' => '/img/personagens/mine.jpg'],
+            ['nome' => 'Tatsumi', 'imagem' => '/img/personagens/tatsumi.jpg'],
+            ['nome' => 'Leone', 'imagem' => '/img/personagens/leone.jpg'],
+            ['nome' => 'Sheele', 'imagem' => '/img/personagens/sheele.jpg'],
+            ['nome' => 'Lubbock', 'imagem' => '/img/personagens/lubbock.jpg'],
+            ['nome' => 'Bulat', 'imagem' => '/img/personagens/bulat.jpg'],
+        ];
+
+        foreach ($personagens as $personagem) {
+            Personagem::query()->updateOrCreate(
+                ['nome' => $personagem['nome']],
+                ['imagem' => $personagem['imagem']]
+            );
         }
     }
 }

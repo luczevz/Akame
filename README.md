@@ -6,7 +6,7 @@ Projeto de estudo. O objetivo é praticar **Laravel + React**:
 - React na tela
 - SQL Server como banco
 
-O Laravel entrega a API. O React monta a página. O Vite sobe com `npm run dev`.
+O Laravel entrega a API. O React monta o site. O Vite sobe com `npm run dev`. O aplicativo de celular fica em `mobile/` e usa Expo.
 
 ## Documentação de estudos
 
@@ -26,5 +26,6 @@ npm run dev
 4. Acesse [http://localhost](http://localhost).
 5. Confira a API em [http://localhost/api/personagens](http://localhost/api/personagens).
 6. Para o estudo de rotas, abra também [http://localhost/aula](http://localhost/aula) e [http://localhost/aula-home](http://localhost/aula-home).
+7. Para o aplicativo, entre em `mobile` e rode `npm start`.
 
 No SSMS, conecte em `DESKTOP-62IJKLC\MSSQLSERVER01` e abra o banco `Akame`.

@@ -11,7 +11,7 @@ class PersonagemController extends Controller
     {
         $personagens = Personagem::query()
             ->orderBy('id')
-            ->get(['id', 'nome']);
+            ->get(['id', 'nome', 'imagem']);
 
         return response()->json($personagens);
     }

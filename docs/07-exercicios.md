@@ -22,7 +22,7 @@ Faça na ordem. Cada exercício treina uma peça.
 ## Nível 3 — SQL Server
 
 1. Rode `SELECT * FROM migrations;`.
-2. Rode `SELECT id, nome FROM personagens ORDER BY id;`.
+2. Rode `SELECT id, nome, imagem FROM personagens ORDER BY id;`.
 3. Troque um nome no SSMS, atualize a página e veja a lista.
 
 ## Nível 4 — API Laravel

@@ -42,9 +42,18 @@ npm run build
 
 `npm install` baixa as dependências. `npm run dev` sobe o Vite. Deixe esse terminal aberto enquanto estuda a tela.
 
+## Aplicativo Expo
+
+```powershell
+cd "C:\LUCAS AZEVEDO DE SOUZA\Akame\mobile"
+npm start
+npm run web
+```
+
 ## Site
 
 - Página: [http://localhost](http://localhost)
 - API: [http://localhost/api/personagens](http://localhost/api/personagens)
 - Vite: [http://localhost:5173](http://localhost:5173)
 - Saúde do Laravel: [http://localhost/up](http://localhost/up)
+- App no navegador: [http://localhost:8081](http://localhost:8081)
